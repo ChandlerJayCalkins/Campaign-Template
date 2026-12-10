@@ -2,14 +2,15 @@
 Tables to use to get inspiration on ways to start planning your adventures or to make your encounters more interesting.
 
 1. [Dungeons](#Dungeons)
-2. [Terrain](#Terrain)
-3. [Items](#Items)
-4. [NPCs](#NPCs)
-5. [Puzzles](#Puzzles)
+2. [Settlements](#Settlements)
+3. [Terrain](#Terrain)
+4. [Items](#Items)
+5. [NPCs](#NPCs)
+6. [Puzzles](#Puzzles)
 
 ---
 # Dungeons
-## Dungeon Locations
+### Dungeon Locations
 
 | d20 | Dungeon Location                                                                                         |
 | --- | -------------------------------------------------------------------------------------------------------- |
@@ -34,7 +35,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 19  | Fantastical Anomaly (floating island, inside a giant creature's stomach, a lake you can breath in, etc.) |
 | 20  | Location in Another Plane of Existence                                                                   |
 
-## Dungeon Themes
+### Dungeon Themes
 
 | d6  | Dungeon Theme                     |
 | --- | --------------------------------- |
@@ -44,6 +45,57 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 4   | Haunted / cursed                  |
 | 5   | Intelligent monster's lair        |
 | 6   | Enemy faction base                |
+
+---
+# Settlements
+### Key Businesses
+
+| d20 | Business                |
+| --- | ----------------------- |
+| 1   | Trading Post / Pawnshop |
+| 2   | Grocer / Delicatessen   |
+| 3   | Baker                   |
+| 4   | Butcher                 |
+| 5   | Carpenter               |
+| 6   | Smithy                  |
+| 7   | Weaver                  |
+| 8   | Tailor                  |
+| 9   | Chandler                |
+| 10  | Potter                  |
+| 11  | Ropemaker               |
+| 12  | Mason                   |
+| 13  | Armorer                 |
+| 14  | Fort                    |
+| 15  | Jail                    |
+| 16  | Stables / Ferrier       |
+| 17  | Tavern                  |
+| 18  | Inn                     |
+| 19  | Government              |
+| 20  | Farm                    |
+
+### Special Businesses
+
+| d20 | Business                              |
+| --- | ------------------------------------- |
+| 1   | Apothecary / Alchemist / Herbalist    |
+| 2   | Mapmaker / Cartographer               |
+| 3   | Library / Bookstore                   |
+| 4   | Curiosity Shop / Magic Item Shop      |
+| 5   | Jeweler                               |
+| 6   | Moneylender / Bank                    |
+| 7   | Undertaker                            |
+| 8   | Temple                                |
+| 9   | Scribe / Sage / Lawyer / Translator   |
+| 10  | Entertainment                         |
+| 12  | Painter                               |
+| 13  | Spellcaster / Mage's Guild            |
+| 14  | Bounty Hunter / Assassin / Mercenary  |
+| 15  | Courier / Freighter                   |
+| 16  | Guide                                 |
+| 17  | Barber / Dentist                      |
+| 18  | Thieves' Guild                        |
+| 19  | Maintainers / Cleaners / Lamplighters |
+| 20  | Mine                                  |
 
 ---
 # Terrain
