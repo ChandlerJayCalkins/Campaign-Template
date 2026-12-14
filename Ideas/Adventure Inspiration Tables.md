@@ -7,6 +7,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 4. [Items](#Items)
 5. [NPCs](#NPCs)
 6. [Puzzles](#Puzzles)
+7. [Objectives](#Objectives)
 
 ---
 # Dungeons
@@ -434,7 +435,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 
 ---
 # Puzzles
-## Puzzle Goals
+### Puzzle Goals
 
 | d10 | Puzzle Goal                                                                                  |
 | --- | -------------------------------------------------------------------------------------------- |
@@ -449,7 +450,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 9   | Obtain a status effect that would help with something else                                   |
 | 10  | Destroy / dispose of an item correctly                                                       |
 
-## Puzzle Mechanics
+### Puzzle Mechanics
 
 | d10 | Puzzle Mechanic                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -463,3 +464,28 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 8   | Certain prayers / songs / dances / arcane utterances under certain circumstances cause certain things to happen                                                                                                                                                                                                                                                                                                                                                                              |
 | 9   | Moving the correct items / creatures around into the correct places at the correct times to cause certain things to happen                                                                                                                                                                                                                                                                                                                                                                   |
 | 10  | A mechanism that unlocks various rooms, but only one room can be unlocked at a time and things that can't be moved from each room are needed elsewhere                                                                                                                                                                                                                                                                                                                                       |
+
+---
+# Objectives
+
+## Encounter Objectives
+
+| d8  | Encounter Objective          |
+| --- | ---------------------------- |
+| 1   | Kill all enemies             |
+| 2   | Survive for long enough      |
+| 3   | Defend something / someone   |
+| 4   | Retrieve something / someone |
+| 5   | Relocate                     |
+| 6   | Destroy something            |
+| 7   | De-escalate                  |
+| 8   | Deliver something / someone  |
+
+## Adventure Objectives
+
+| d4  | Adventure Objective                  |
+| --- | ------------------------------------ |
+| 1   | Kill a bad guy / kill bad guys       |
+| 2   | Capture a bad guy / capture bad guys |
+| 3   | Retrieve something / someone         |
+| 4   | Deliver something / someone          |
