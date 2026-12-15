@@ -470,22 +470,26 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 
 ## Encounter Objectives
 
-| d8  | Encounter Objective          |
-| --- | ---------------------------- |
-| 1   | Kill all enemies             |
-| 2   | Survive for long enough      |
-| 3   | Defend something / someone   |
-| 4   | Retrieve something / someone |
-| 5   | Relocate                     |
-| 6   | Destroy something            |
-| 7   | De-escalate                  |
-| 8   | Deliver something / someone  |
+| d8  | Encounter Objective                                   |
+| --- | ----------------------------------------------------- |
+| 1   | Kill all enemies                                      |
+| 2   | Survive until something happens                       |
+| 3   | Defend something / someone                            |
+| 4   | Retrieve something / someone                          |
+| 5   | Get to a goal location / Escape from current location |
+| 6   | Destroy something / Stop an event                     |
+| 7   | De-escalate / Stop a fight                            |
+| 8   | Deliver something / someone                           |
 
 ## Adventure Objectives
 
-| d4  | Adventure Objective                  |
-| --- | ------------------------------------ |
-| 1   | Kill a bad guy / kill bad guys       |
-| 2   | Capture a bad guy / capture bad guys |
-| 3   | Retrieve something / someone         |
-| 4   | Deliver something / someone          |
+| d8  | Adventure Objective                          |
+| --- | -------------------------------------------- |
+| 1   | Kill bad guy / bad guys                      |
+| 2   | Capture bad guy / bad guys                   |
+| 3   | Drive out bad guy / bad guys                 |
+| 4   | Retrieve something / someone                 |
+| 5   | Deliver something / someone                  |
+| 6   | Do something at a specific location          |
+| 7   | Scout / find something / check for something |
+| 8   | Influence someone / some people              |
