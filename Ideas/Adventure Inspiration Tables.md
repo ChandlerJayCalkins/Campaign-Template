@@ -11,7 +11,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 
 ---
 # Dungeons
-### Dungeon Locations
+## Dungeon Locations
 
 | d20 | Dungeon Location                                                                                         |
 | --- | -------------------------------------------------------------------------------------------------------- |
@@ -36,7 +36,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 19  | Fantastical Anomaly (floating island, inside a giant creature's stomach, a lake you can breath in, etc.) |
 | 20  | Location in Another Plane of Existence                                                                   |
 
-### Dungeon Themes
+## Dungeon Themes
 
 | d6  | Dungeon Theme                     |
 | --- | --------------------------------- |
@@ -49,7 +49,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 
 ---
 # Settlements
-### Key Businesses
+## Key Businesses
 
 | d20 | Business                |
 | --- | ----------------------- |
@@ -74,7 +74,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 19  | Government              |
 | 20  | Farm                    |
 
-### Special Businesses
+## Special Businesses
 
 | d20 | Business                              |
 | --- | ------------------------------------- |
@@ -110,7 +110,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 5   | [Terrain That Doesn't Conform to Normal Expectations](#Terrain%20That%20Doesn't%20Conform%20to%20Normal%20Expectations) |
 | 6   | [Tactical Locations](#Tactical%20Locations)                                                                             |
 
-### Water
+## Water
 
 | d4  | Type of Water                                       |
 | --- | --------------------------------------------------- |
@@ -119,7 +119,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Deep, still water (deep pond, lake, well, etc.)     |
 | 4   | Vertical water (fountain, waterfall, geysers, etc.) |
 
-### Manipulatable Terrain
+## Manipulatable Terrain
 
 | d4  | Type of Manipulatable Terrain                                                                                                                                        |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -128,7 +128,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Movable (block passageways, give cover, cause damage, etc.)                                                                                                          |
 | 4   | Magic (thoughts change terrain, spellcasters can take magic action to change terrain, certain parts of terrain can be interacted with to change other terrain, etc.) |
 
-### Terrain That Changes on its Own
+## Terrain That Changes on its Own
 
 | d4  | Type of Self Changing Terrain |
 | --- | ----------------------------- |
@@ -137,7 +137,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Forces players to move        |
 | 4   | Creates / removes cover       |
 
-### Dangerous Terrain
+## Dangerous Terrain
 
 | d6  | Types of Dangerous Terrain                                                                                                                                                                                |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -148,7 +148,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 5   | Breakable (breaks to fall down / over, breaks beneath to create a drop, breaks to release something like water or a monster, etc.)                                                                        |
 | 6   | Terrain that creates more danger (stepping on loud stone that wakes up monsters, stepping into a magic circle with fiends trapped inside, stepping on plants that anger surrounding flora into attacking) |
 
-### Terrain That Doesn't Conform to Normal Expectations
+## Terrain That Doesn't Conform to Normal Expectations
 
 | d4  | Type of Nonconforming Terrain                                                              |
 | --- | ------------------------------------------------------------------------------------------ |
@@ -157,7 +157,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Terrain that moves that shouldn't be moving (stone with ocean-like waves, )                |
 | 4   | Things that don't feel like they should (sharp carpet, sticky wood, vibrating stone, etc.) |
 
-### Tactical Locations
+## Tactical Locations
 
 | d6  | Type of Tactical Location                                                                                                                                                                                                                                                                                           |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -182,7 +182,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 7   | [Items With Information](#Items%20With%20Information)                     |
 | 8   | [Items That Present a Challenge](#Items%20That%20Present%20a%20Challenge) |
 
-### Plants
+## Plants
 
 | d4  | Type of Plants                                                                                    |
 | --- | ------------------------------------------------------------------------------------------------- |
@@ -191,7 +191,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Harmful / Sharp / Poison Plants                                                                   |
 | 4   | Animated / Moving Plants                                                                          |
 
-### Furniture
+## Furniture
 
 | d6  | Type of Furniture                                                                             |
 | --- | --------------------------------------------------------------------------------------------- |
@@ -202,7 +202,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 5   | Workstations: Desk / Forge / Tanning Rack / Work Bench / Alchemy Station / Kitchen / Easel    |
 | 6   |                                                                                               |
 
-### Weapons & Ammo
+## Weapons & Ammo
 
 **Weapons**
 
@@ -258,7 +258,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3-6  | Bolts (Crossbows) |
 | 7-12 | Arrows (Bows)     |
 
-### Items That Cause Damage
+## Items That Cause Damage
 
 **Triggers**
 
@@ -290,7 +290,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 11  | Shoots / stabs (piercing)                           |
 | 12  | Slashes (slashing)                                  |
 
-### Items With Magical Effects
+## Items With Magical Effects
 
 **Triggers**
 
@@ -305,6 +305,8 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 7   | Upon damaging it           |
 | 8   | Upon casting magic near it |
 
+**Magical Effects**
+
 | d10 | Magical Effect                                                                                                                            |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | Casts polymorph                                                                                                                           |
@@ -318,7 +320,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 9   | Alters terrain (around it, specific location, etc.)                                                                                       |
 | 10  | Gives supernatural insight / information (reads minds, sees a person's past, sees a person's feelings, sees the past of a location, etc.) |
 
-### Items That Can't Be Reached
+## Items That Can't Be Reached
 
 | d8  | Way That an Item Can't be Reached |
 | --- | --------------------------------- |
@@ -331,7 +333,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 7   | Is held by something dangerous    |
 | 8   | Magically keeps moving away       |
 
-### Items With Information
+## Items With Information
 
 | d4  | Presentation of Information                                                                                                                                             |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -340,7 +342,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Magic item with a sensory effect triggered by something (glows near goblins, vibrates when pointed toward something, heats up when magic is casted within 1 foot, etc.) |
 | 4   | Magic item that talks to you                                                                                                                                            |
 
-### Items That Present a Challenge
+## Items That Present a Challenge
 
 | d4  | Type of Challenge                                                                                                                               |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -359,7 +361,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | [NPC That PCs Have to Put Up With](#NPC%20That%20PCs%20Have%20to%20Put%20Up%20With)           |
 | 4   | [NPC With Special Abilities](#NPC%20With%20Special%20Abilities)                               |
 
-### NPC Preventing PCs from Doing Something
+## NPC Preventing PCs from Doing Something
 
 **Things NPCs Can Prevent From PCs**
 
@@ -379,7 +381,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Intimidate                   |
 | 4   | Bribe                        |
 
-### NPC Sharing a Common Goal With PCs
+## NPC Sharing a Common Goal With PCs
 
 | d4  | Common Goal                                                           |
 | --- | --------------------------------------------------------------------- |
@@ -388,7 +390,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Wants the same information the PCs do                                 |
 | 4   | Wants to fix the same thing the PCs do                                |
 
-### NPC That PCs Have to Put Up With
+## NPC That PCs Have to Put Up With
 
 **NPC Annoyances**
 
@@ -408,7 +410,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 3   | Has social connections to other NPCs the PCs need access to                                    |
 | 4   | Has magical ability the PCs need                                                               |
 
-### NPC With Special Abilities
+## NPC With Special Abilities
 
 | d20 | Ability                                                                                          |
 | --- | ------------------------------------------------------------------------------------------------ |
@@ -435,7 +437,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 
 ---
 # Puzzles
-### Puzzle Goals
+## Puzzle Goals
 
 | d10 | Puzzle Goal                                                                                  |
 | --- | -------------------------------------------------------------------------------------------- |
@@ -450,7 +452,7 @@ Tables to use to get inspiration on ways to start planning your adventures or to
 | 9   | Obtain a status effect that would help with something else                                   |
 | 10  | Destroy / dispose of an item correctly                                                       |
 
-### Puzzle Mechanics
+## Puzzle Mechanics
 
 | d10 | Puzzle Mechanic                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
